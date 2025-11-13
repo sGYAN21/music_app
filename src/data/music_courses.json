@@ -1,0 +1,154 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "https://img.freepik.com/free-photo/headstock-classical-fingerboard-wood-fretboard_1172-289.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Piano Essentials",
+      "slug": "piano-essentials",
+      "description": "Master the piano from scratch with easy-to-follow lessons and practice exercises.",
+      "price": 89.99,
+      "instructor": "Jane Smith",
+      "isFeatured": false,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5d9LhJ41HMZIGQnXvFjUWRvPem5NkkvXrGg&s"
+    },
+    {
+      "id": 3,
+      "title": "Digital Photography Basics",
+      "slug": "digital-photography-basics",
+      "description": "Discover how to take stunning photos with any camera and improve your photography skills.",
+      "price": 79.99,
+      "instructor": "Mark Johnson",
+      "isFeatured": true,
+      "image": "https://www.thoughtco.com/thmb/ghwaW1EpTXfWbMfRxxtpG-I8sjk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/photography-2188818_1920-331a85a054c846199636a7a56735a7a9.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Web Development Bootcamp",
+      "slug": "web-development-bootcamp",
+      "description": "Build modern and responsive websites using HTML, CSS, JavaScript, and React.",
+      "price": 119.99,
+      "instructor": "Emily Carter",
+      "isFeatured": true,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgSFyP4kmOD1GiO5lmkqc2sUVXwoClNWJWeA&s"
+    },
+    {
+      "id": 5,
+      "title": "Graphic Design for Beginners",
+      "slug": "graphic-design-for-beginners",
+      "description": "Learn design principles, color theory, and tools like Adobe Photoshop and Illustrator.",
+      "price": 69.99,
+      "instructor": "Alex Brown",
+      "isFeatured": false,
+      "image": "https://www.intechnic.com/hubfs/Blog/Featured%20Images/Graphic%20Design%20Process%20for%20New%20Websites%20-%20A%20Guide%20for%20Clients.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Full Stack JavaScript Developer",
+      "slug": "full-stack-javascript-developer",
+      "description": "Become a full-stack web developer using Node.js, Express, MongoDB, and React.",
+      "price": 149.99,
+      "instructor": "Chris Lee",
+      "isFeatured": true,
+      "image": "https://codingbytes.com/wp-content/uploads/2022/03/full-stack-web-development.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Data Science with Python",
+      "slug": "data-science-with-python",
+      "description": "Learn data analysis, visualization, and machine learning with Python and popular libraries.",
+      "price": 139.99,
+      "instructor": "Sophia Patel",
+      "isFeatured": true,
+      "image": "https://www.almondsolutions.com/images/blog-data-science-050122.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Digital Marketing Masterclass",
+      "slug": "digital-marketing-masterclass",
+      "description": "Grow your business with SEO, content marketing, and social media advertising techniques.",
+      "price": 89.99,
+      "instructor": "Michael Green",
+      "isFeatured": false,
+      "image": "https://coursegate.co.uk/wp-content/uploads/2019/11/Digital-Marketing-Masterclass-12-Courses-in-1.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Artificial Intelligence Fundamentals",
+      "slug": "artificial-intelligence-fundamentals",
+      "description": "Understand the core concepts of AI, neural networks, and deep learning models.",
+      "price": 159.99,
+      "instructor": "Dr. Linda Kim",
+      "isFeatured": true,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgnzol71vTXNjcG6b4SEkkaW6oJTvSvZMgrw&s"
+    },
+    {
+      "id": 10,
+      "title": "Mobile App Development with Flutter",
+      "slug": "mobile-app-development-flutter",
+      "description": "Create beautiful cross-platform mobile apps using Flutter and Dart.",
+      "price": 109.99,
+      "instructor": "Daniel Adams",
+      "isFeatured": false,
+      "image": "https://2softsoftware.com/wp-content/uploads/2025/04/flutter-Development-2Soft-Software.webp"
+    },
+    {
+      "id": 11,
+      "title": "Cybersecurity for Beginners",
+      "slug": "cybersecurity-for-beginners",
+      "description": "Protect your systems from threats and learn ethical hacking fundamentals.",
+      "price": 99.99,
+      "instructor": "Evelyn Harris",
+      "isFeatured": true,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzgLSbmgYxJMTJcUwssl1hmgjJjLsURQsWjg&s"
+    },
+    {
+      "id": 12,
+      "title": "UI/UX Design Principles",
+      "slug": "ui-ux-design-principles",
+      "description": "Design user-friendly interfaces and experiences using Figma and Adobe XD.",
+      "price": 84.99,
+      "instructor": "Olivia Martin",
+      "isFeatured": false,
+      "image": "https://img.freepik.com/free-vector/gradient-dark-mode-app-template_52683-118055.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+    {
+      "id": 13,
+      "title": "React Native Complete Guide",
+      "slug": "react-native-complete-guide",
+      "description": "Build native mobile apps with React Native and integrate APIs and databases.",
+      "price": 119.99,
+      "instructor": "David Wilson",
+      "isFeatured": true,
+      "image": "https://www.brainvire.com/blog/wp-content/uploads/2025/05/React-Native-Cross-Platform-Mobile-App-Development-Your-Complete-Guide-1024x573.webp"
+    },
+    {
+      "id": 14,
+      "title": "Machine Learning A–Z",
+      "slug": "machine-learning-a-z",
+      "description": "Master supervised and unsupervised learning, model evaluation, and real-world projects.",
+      "price": 149.99,
+      "instructor": "Rachel White",
+      "isFeatured": true,
+      "image": "https://img-c.udemycdn.com/course/750x422/2598110_64c8_3.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Blockchain Development Fundamentals",
+      "slug": "blockchain-development-fundamentals",
+      "description": "Explore blockchain technology, smart contracts, and decentralized applications.",
+      "price": 159.99,
+      "instructor": "James Parker",
+      "isFeatured": false,
+      "image": "https://deerwalktrainingcenter.com/assets/course_logo_664de70b5e506_1716381451.jpg"
+    }
+  ]
+}
